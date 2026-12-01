@@ -7,22 +7,8 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
-<body>
-<div class="w-[1186px] h-[1170px] relative bg-white overflow-hidden">
-  <div class="w-[1186px] h-36 left-0 top-0 absolute bg-zinc-300"></div>
-  <div data-asset-type="Icon" data-asset="false" data-button="true" data-direction="Horizontal" data-variant="Stroke" class=" h-80 min-w-60 p-6 left-[319px] top-[367px] absolute bg-Background-Default-Default rounded-lg outline outline-1 outline-offset-[-1px] outline-Border-Default-Default inline-flex justify-start items-start gap-6 flex-wrap content-start">
-    <div class="flex-1 min-w-40 inline-flex flex-col justify-start items-start gap-4">
-      <div class="self-stretch flex flex-col justify-start items-start gap-2">
-        <div class="self-stretch h-16 justify-start text-Accents-Brown text-3xl font-semibold font-['Source_Serif_4']">Join The Waitlist</div>
-        <div class="self-stretch justify-start text-Accents-Brown text-xl font-light font-['Source_Serif_4']">We are currently in the process of creating our studio and looking to judge member interest. Sign up now to reserve your spot and let us know what classes/glazes/services you would like to see provided. </div>
-      </div>
-      <div data-align="Start" data-button-end="true" data-button-start="false" class="self-stretch h-14 inline-flex justify-center items-end gap-4">
-        <div data-has-icon-end="false" data-has-icon-start="false" data-size="Medium" data-state="Default" data-variant="Neutral" class="size- p-3 bg-red-400 rounded-lg outline outline-1 outline-offset-[-1px] outline-Border-Neutral-Secondary flex justify-center items-center gap-2 overflow-hidden">
-          <div class="justify-start text-stone-200 text-base font-bold font-['Source_Serif_4']">Join The Waitlist</div>
-        </div>
-      </div>
-    </div>
-  </div>
+<body class="min-h-screen flex flex-col bg-white">
+<header class="h-36 relative bg-zinc-300 overflow-hidden shrink-0">
   <img class="size-52 left-[214px] top-[-6px] absolute" src="1.png" alt="">
   <img class="size-52 left-[-45px] top-[-18px] absolute" src="2.png" alt="">
 
@@ -36,7 +22,21 @@
       </text>
     </svg>
   </h1>
-</div>
-<div class="w-[1186px] h-36 relative"></div>
+</header>
+<main class="flex-1 flex items-center justify-center p-6">
+  <div data-asset-type="Icon" data-asset="false" data-button="true" data-direction="Horizontal" data-variant="Stroke" class="w-full max-w-[867px] min-h-[20rem] p-6 bg-Background-Default-Default rounded-lg outline outline-1 outline-offset-[-1px] outline-Border-Default-Default flex justify-start items-start gap-6 flex-wrap content-start">
+    <div class="flex-1 min-w-0 flex flex-col justify-start items-start gap-4">
+      <div class="self-stretch flex flex-col justify-start items-start gap-2">
+        <div class="self-stretch min-h-[4rem] justify-start text-Accents-Brown text-3xl font-semibold font-['Source_Serif_4']">Join The Waitlist</div>
+        <div class="self-stretch justify-start text-Accents-Brown text-xl font-light font-['Source_Serif_4']">We are currently in the process of creating our studio and looking to judge member interest. Sign up now to reserve your spot and let us know what classes/glazes/services you would like to see provided. </div>
+      </div>
+      <div data-align="Start" data-button-end="true" data-button-start="false" class="self-stretch min-h-[3.5rem] inline-flex justify-center items-end gap-4">
+        <div data-has-icon-end="false" data-has-icon-start="false" data-size="Medium" data-state="Default" data-variant="Neutral" class="size- p-3 bg-red-400 rounded-lg outline outline-1 outline-offset-[-1px] outline-Border-Neutral-Secondary flex justify-center items-center gap-2 overflow-hidden">
+          <div class="justify-start text-stone-200 text-base font-bold font-['Source_Serif_4']">Join The Waitlist</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
 </body>
 </html>
